@@ -168,4 +168,4 @@ Google 的 [Antigravity 服务条款](https://antigravity.google/terms)禁止把
 
 ## License
 
-MIT
+[MITNC-1.0（fishing-dev-sm 原创部分）与 MIT（其他贡献）](./LICENSE)

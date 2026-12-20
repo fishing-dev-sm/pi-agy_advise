@@ -98,4 +98,4 @@ python3 scripts/audit_report.py feedback <invocation_id> helpful --note "简短�
 
 本组件只调用本机单账号的官方 headless CLI，不代理、不转发、不多账号轮换，也不绕过任何限额。使用者仍需确认所在账号类型的服务条款。
 
-代码与基础传输、复核规范演化自 [`pi-agy_advise@dbc9ad2`](https://github.com/fishing-dev-sm/pi-agy_advise/commit/dbc9ad2954797cd0a95ccfac4de6440839641de8)，并作为可选配套在同一仓库发布。许可证见根目录的 [MIT License](../LICENSE)。
+代码与基础传输、复核规范演化自 [`pi-agy_advise@dbc9ad2`](https://github.com/fishing-dev-sm/pi-agy_advise/commit/dbc9ad2954797cd0a95ccfac4de6440839641de8)，并作为可选配套在同一仓库发布。许可证见根目录的 [许可说明：外部贡献保留 MIT](../LICENSE)。
